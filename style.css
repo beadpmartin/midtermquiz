@@ -1,0 +1,92 @@
+/* RESET */
+* { 
+	margin: 0px; 
+	padding: 0px; 
+	box-sizing: border-box; 
+	font-family: Arial, sans-serif;
+	line-height: 1.5; 
+	gap: 20px;
+	}
+	
+body { 
+	background-color: #f3eeef; 
+	padding: 40px 40px;
+	}
+	
+.header{
+	text-align: center
+	}
+
+.header p{
+	margin-top: 5px;
+	margin-bottom: 30px
+	}
+	
+/* FLEX CONTAINER */
+.container {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: stretch;
+	}
+
+/* CARD */
+.card {
+	background-color: white;
+	border-radius: 20px;
+	padding: 0px;
+	box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.1);
+	overflow: hidden;
+	flex: 0 0 600px;
+	flex-grow: 1;
+	}
+	
+.card img {
+	width: 100%;
+	height: auto;
+	display: block;
+	}
+
+.card h2 {
+	padding-top: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+	}
+
+.card p	 {
+	padding-left: 20px;
+	padding-right: 20px;
+	flex-grow: 1;
+	}
+	
+.btn {	
+	display: inline-block;
+	padding: 8px 12px;
+	background: black;
+	color: white;
+	text-decoration: none;
+	border-radius: 12px;
+	margin: 20px 20px;
+	align-self: bottom;
+	}
+
+/* =============== */
+/* TABLET (<960px) */
+/* =============== */
+@media (max-width: 960px) {
+	.card{
+		flex: 1 1 45%;
+		max-width: 45%;
+	}
+}
+	
+/* =============== */
+/* MOBILE (<428px) */
+/* =============== */
+@media (max-width: 428px) {
+	.card{
+		flex: 1 1 100%;
+		max-width: 100%;
+	}
+}
+
